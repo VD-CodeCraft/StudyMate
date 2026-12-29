@@ -43,5 +43,4 @@ Create a `.streamlit/secrets.toml` file and add:
 Never share or upload your API key publicly.
 
 # Developed By
-VEENA DARSANAN A
-*VD CodeCraft*
+VEENA DARSANAN A | VD CodeCraft
